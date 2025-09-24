@@ -1,0 +1,145 @@
+.faculty-dashboard {
+  padding: 0;
+}
+
+.courses-list {
+  padding: 20px;
+}
+
+.course-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.course-item:last-child {
+  border-bottom: none;
+}
+
+.course-info {
+  flex: 1;
+}
+
+.course-info h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+}
+
+.course-info p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.course-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 120px;
+}
+
+.course-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.submissions-list {
+  padding: 20px;
+}
+
+.submission-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.submission-item:last-child {
+  border-bottom: none;
+}
+
+.submission-info {
+  flex: 1;
+}
+
+.submission-info h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+}
+
+.submission-info p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0 0 4px 0;
+}
+
+.submission-time {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.submission-status {
+  min-width: 80px;
+}
+
+.status-badge.pending {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--warning-color);
+}
+
+.status-badge.graded {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--success-color);
+}
+
+.submission-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 12px;
+  height: auto;
+}
+
+/* Flipping cards */
+.flip-card {
+  perspective: 1000px;
+}
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  transform-style: preserve-3d;
+  transition: transform 0.6s ease;
+}
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  inset: 0;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+  padding: 14px;
+  backface-visibility: hidden;
+}
+.flip-card-back { transform: rotateY(180deg); }
+.fac-top { display: flex; gap: 12px; align-items: center; }
+.fac-avatar { width: 52px; height: 52px; border-radius: 9999px; object-fit: cover; border: 2px solid var(--border-light); }
+.fac-name { margin: 0; }
+.fac-designation { color: var(--text-secondary); font-size: 13px; }
+.fac-meta { margin-top: 10px; color: var(--text-secondary); font-size: 13px; display: grid; gap: 6px; }
+.fac-row { display: flex; gap: 8px; align-items: center; }
+.fac-rating { margin-top: 10px; font-weight: 700; color: var(--text-primary); }

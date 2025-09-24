@@ -1,0 +1,39 @@
+# Node / React
+node_modules/
+
+# Build outputs
+build/
+dist/
+.temp/
+.tmp/
+.cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Tests / Coverage
+coverage/
+.jest-cache/
+.jest
+
+# Misc
+*.local
+*.log
+
+# Images/exports
+*.orig
