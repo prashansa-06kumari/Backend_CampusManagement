@@ -53,12 +53,10 @@ const Register = () => {
     const additionalData = {};
     if (formData.role === 'student') {
       additionalData.studentId = formData.studentId || `STU${Date.now()}`;
-      additionalData.department = '507f1f77bcf86cd799439011'; // Default department ID
       additionalData.semester = formData.semester;
       additionalData.batch = formData.batch || '2024';
     } else if (formData.role === 'faculty') {
       additionalData.employeeId = formData.employeeId || `FAC${Date.now()}`;
-      additionalData.department = '507f1f77bcf86cd799439011'; // Default department ID
       additionalData.designation = formData.designation || 'Assistant Professor';
       additionalData.qualification = formData.qualification || 'PhD';
     } else if (formData.role === 'admin') {
@@ -66,7 +64,6 @@ const Register = () => {
       additionalData.adminLevel = formData.adminLevel || 'super';
       additionalData.departmentAccess = formData.departmentAccess || 'All Departments';
     }
-
     const userData = {
       name: formData.name,
       email: formData.email,
