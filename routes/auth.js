@@ -8,7 +8,8 @@ const router = express.Router();
 
 // Generate JWT Token
 const generateToken = (userId) => {
-  return jwt.sign({ userId }, process.env.JWT_SECRET, { expiresIn: '7d' });
+  const secret = process.env.JWT_SECRET || 'your_super_secret_jwt_key_here_make_it_long_and_secure_12345';
+  return jwt.sign({ userId }, secret, { expiresIn: '7d' });
 };
 
 // Register
@@ -118,7 +119,8 @@ router.get('/me', async (req, res) => {
       return res.status(401).json({ message: 'No token provided' });
     }
 
-    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+    const secret = process.env.JWT_SECRET || 'your_super_secret_jwt_key_here_make_it_long_and_secure_12345';
+    const decoded = jwt.verify(token, secret);
     const user = await User.findById(decoded.userId).select('-password');
     
     if (!user) {

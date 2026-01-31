@@ -5,6 +5,10 @@ const http = require('http');
 const socketIo = require('socket.io');
 require('dotenv').config();
 
+// Debug environment variables
+console.log('JWT_SECRET:', process.env.JWT_SECRET ? 'SET' : 'NOT SET');
+console.log('MONGODB_URI:', process.env.MONGODB_URI || 'NOT SET');
+
 const app = express();
 const server = http.createServer(app);
 const io = socketIo(server, {
